@@ -41,3 +41,9 @@ figcaption{font-size:.85rem;color:var(--muted);margin-top:.3rem}
 .checklist li::marker{content:"☐  "}
 footer{text-align:center;padding:2.5rem 1rem;color:var(--muted)}.small{font-size:.8rem}
 @media(max-width:600px){.step,.verdict{grid-template-columns:1fr}.step img{aspect-ratio:4/3}.verdict img{width:140px}.g3{grid-template-columns:1fr 1fr}.g3 figure:last-child{grid-column:span 2}.g3 figure:last-child img{aspect-ratio:4/3}}
+.intro{padding:3rem 0 1rem;border:0}.intro h1{color:var(--ink)}
+.cities{display:grid;gap:1rem;border:0;padding-top:0}
+.city{display:grid;grid-template-columns:200px 1fr;gap:1.2rem;align-items:center;background:var(--card);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.city img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}.city h2{margin:.1rem 0}.city .kicker{color:var(--muted)}
+.city.soon{grid-template-columns:1fr;padding:1.2rem 1.4rem;background:none;border:2px dashed var(--line);box-shadow:none;color:var(--muted)}
+@media(max-width:600px){.city{grid-template-columns:1fr}.city>div{padding:0 1rem 1rem}}
