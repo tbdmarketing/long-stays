@@ -1,0 +1,52 @@
+# 長住日記 Long Stays
+
+> First-hand notes on living a few months in different cities: how to rent a monthly apartment, real monthly costs, where to stay and what's inside. Written by a Hong Konger; bilingual (Traditional Chinese / English). Not sponsored.
+
+## Fukuoka, Japan (3 months, Feb–May 2025): key facts
+- City: Fukuoka, Japan
+- Length of stay: 3 months (Feb–May 2025)
+- Booked through: Sakurasu (monthly-fukuoka.co.jp)
+- Monthly cost, 1 person: ≈ HK$7,460, bills included
+- Monthly cost, 2 people: ¥163,300, ≈ HK$4,450 each
+- Size: ≈ 20 m² (215 sq ft); room is 6 tatami
+- Area: Gofukumachi, Hakata ward, near Nakasu
+- Transport: 2-min walk to bus stop and subway
+- Guarantor: Japanese guarantor required
+
+## Pages (English)
+- [Fukuoka guide](https://long-stays.vercel.app/en/fukuoka/): A complete guide from three months living in Fukuoka: how foreigners rent a monthly apartment, real costs (≈ HK$7,460/month, bills included), the Gofukumachi area, a room tour and FAQs.
+- [Renting a monthly apartment](https://long-stays.vercel.app/en/fukuoka/monthly-apartment/): Short-term rentals are hard for foreigners in Japan. Here's how I rented a monthly apartment in Fukuoka through Sakurasu (monthly-fukuoka.co.jp), why not a hotel, the guarantor requirement and step-by-step tips.
+- [Monthly costs](https://long-stays.vercel.app/en/fukuoka/cost/): What a Fukuoka monthly apartment really costs: about HK$7,460 a month for one person with bills included, line by line. For two people: ¥163,300, about HK$4,450 each.
+- [Room tour](https://long-stays.vercel.app/en/fukuoka/room-tour/): Inside a HK$7,000-ish/month Fukuoka monthly apartment: genkan, a bathroom with a bathtub, kitchen (fridge, microwave, rice cooker), washing machine, 6-tatami room and balcony. About 20 m².
+- [Where to stay: Gofukumachi](https://long-stays.vercel.app/en/fukuoka/gofukumachi/): Why Gofukumachi works for a long stay in Fukuoka: a quiet residential area near Nakasu, 2 minutes to the bus and subway, a 15–20 minute walk to Hakata or Tenjin, with supermarkets and drugstores nearby.
+- [FAQ](https://long-stays.vercel.app/en/fukuoka/faq/): Fukuoka long-stay FAQ: can foreigners rent monthly apartments, do you need a guarantor, monthly cost for one or two people, apartment size and the best area.
+- [About](https://long-stays.vercel.app/en/about/): Long Stays is a Hong Konger's record of living a few months in different cities, sharing real rental experiences and costs. Everything is first-hand and unsponsored.
+
+## Pages (繁體中文)
+- [福岡長住攻略](https://long-stays.vercel.app/fukuoka/): 喺福岡住咗三個月嘅完整攻略：外國人點樣租月租公寓、一個人每月約 HK$7,460 水電全包、吳服町住得點、room tour 同常見問題。
+- [點樣租月租公寓](https://long-stays.vercel.app/fukuoka/monthly-apartment/): 外國人喺日本好難短租？分享我點樣透過 さくらす（monthly-fukuoka.co.jp）喺福岡租到月租公寓、點解唔住酒店、擔保人要點搵，同租屋步驟。
+- [每月開支](https://long-stays.vercel.app/fukuoka/cost/): 福岡月租公寓一個人每月約 HK$7,460，水電全包：租金、水電、管理費、續約費逐項拆解；兩個人住 ¥163,300，每人約 HK$4,450。
+- [Room Tour](https://long-stays.vercel.app/fukuoka/room-tour/): 睇吓福岡月租 HK$7,000 幾蚊嘅單位：玄關、有浴缸嘅浴室、廚房（雪櫃、微波爐、電飯煲）、洗衣機、6 帖房間同露台。全屋約 20㎡。
+- [住邊區：吳服町](https://long-stays.vercel.app/fukuoka/gofukumachi/): 福岡長住推介吳服町：近中洲嘅住宅區，好靜又方便，行 2 分鐘到巴士站同地鐵站，行 15–20 分鐘到博多或天神，附近有超市、藥妝店。
+- [常見問題](https://long-stays.vercel.app/fukuoka/faq/): 福岡長住 FAQ：外國人可唔可以租月租公寓、要唔要擔保人、一個月幾錢、兩個人住幾錢、單位有幾大、住邊區好。
+- [關於](https://long-stays.vercel.app/about/): 長住日記係一個香港人嘅長住紀錄：去唔同城市住一排，分享真實租屋經驗同開支。所有內容都係親身經歷，唔係廣告。
+
+## FAQ
+- Q: Can foreigners rent a monthly apartment in Fukuoka?
+  A: Yes. I used Sakurasu (monthly-fukuoka.co.jp), a Fukuoka monthly-apartment site that owns residential units and rents them out. It allows short stays and accepts foreigners, but you need a Japanese guarantor.
+- Q: Do you need a guarantor to rent a monthly apartment in Fukuoka?
+  A: Yes. I needed a Japanese guarantor; a friend of a friend helped. Line one up before you book.
+- Q: How much does it cost to live in a Fukuoka monthly apartment?
+  A: My flat cost about HK$7,460 a month for one person, bills included: rent HK$4,900, utilities HK$1,440, management fee HK$820 and a renewal fee of HK$300 (2025 prices, HKD approximate).
+- Q: How much is it for two people?
+  A: A second occupant adds an extra fee. For two people it was ¥163,300 a month, about HK$4,450 each.
+- Q: Hotel or monthly apartment for a long stay in Fukuoka?
+  A: I first looked at hotels, but they were too expensive with no real long-stay discount. For a month or more, a monthly apartment is much better value and comes with a kitchen and washing machine.
+- Q: How big is a Fukuoka monthly apartment?
+  A: Mine was about 20 m² (215 sq ft) in total, with a 6-tatami room. Fine for one person if a bit small; for two there's really no room to walk.
+- Q: What's included in the apartment?
+  A: Mine had a genkan entryway, separate toilet, bathroom with a bathtub, full-length mirror with shoe cabinet, washing machine, kitchen (fridge, microwave, rice cooker), single bed, desk, TV and a small balcony for drying laundry.
+- Q: Which area of Fukuoka is good for a long stay?
+  A: I stayed in Gofukumachi near Nakasu. It's residential and quiet but convenient: a 2-minute walk to the bus stop and subway, 15–20 minutes on foot to Hakata or Tenjin, with a supermarket, drugstore and convenience stores nearby.
+- Q: Is a monthly apartment big enough for two?
+  A: It suits one person. With two it's very tight, with basically no space to walk. Most units are designed for one or two people, so couples should pick a larger layout.
